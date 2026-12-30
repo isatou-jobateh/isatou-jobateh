@@ -15,6 +15,12 @@ I'm interested in cloud computing, infrastructure automation, and DevOps. I'm bu
 - **Containerization:** Docker
 - **Version Control:** Git & GitHub
 
+###  Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,aws,terraform,docker,git,github,vscode" />
+</p>
+
 ###  Featured Projects
 
 **[Terraform Projects](https://github.com/isatou-jobateh/terraform-projects)**
