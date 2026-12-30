@@ -1,3 +1,5 @@
+![Isatou Jobateh - Aspiring Cloud Engineer](profile-banner.png)
+
 # Hi, I'm Isatou Jobateh 
 
 ### Aspiring Cloud Engineer | DevOps
