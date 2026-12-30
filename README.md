@@ -30,33 +30,38 @@ I'm interested in cloud computing, infrastructure automation, and DevOps. I'm bu
 
 ###  Featured Projects
 
-**[Terraform Projects](https://github.com/isatou-jobateh/terraform-projects)**
+[![Terraform Projects](https://img.shields.io/badge/Terraform_Projects-E8A0BF?style=for-the-badge&logo=terraform&logoColor=382033)](https://github.com/isatou-jobateh/terraform-projects)
 
 Five projects exploring Infrastructure as Code and AWS infrastructure automation.
 
-**[AWS Cloud Projects](https://github.com/isatou-jobateh/aws-cloud-projects)**
+[![AWS Cloud Portfolio](https://img.shields.io/badge/AWS_Cloud_Portfolio-D98DB4?style=for-the-badge&logo=amazonaws&logoColor=382033)](https://github.com/isatou-jobateh/aws-cloud-engineering-portfolio)
 
 My AWS learning journey, including hands-on labs, projects, notes, and architecture diagrams.
 
-**[Linux Projects](https://github.com/isatou-jobateh/Linux-Projects)**
+[![Linux Projects](https://img.shields.io/badge/Linux_Projects-E8A0BF?style=for-the-badge&logo=linux&logoColor=382033)](https://github.com/isatou-jobateh/Linux-Learning-Log)
 
 Linux administration and Bash scripting projects.
 
-**[Python Projects](https://github.com/isatou-jobateh/Python-Projects)**
+[![Python Projects](https://img.shields.io/badge/Python_Projects-E8A0BF?style=for-the-badge&logo=python&logoColor=382033)](https://github.com/isatou-jobateh/Python-Projects)
 
 Python practice and projects.
 
 ###  Learning & Certifications
 
 - IBM SkillsBuild – Docker Essentials
-- AWS Cloud training and hands-on learning
+- AWS Skill Builder - AWS Cloud training and hands-on learning
 - IBM SkillsBuild – Cloud Computing courses
 - SoloLearn – Python
 
-###  Currently Learning
+### 🌱 Currently Learning
 
-Python with AWS, Docker, CI/CD, and Kubernetes.
+![Python with AWS](https://img.shields.io/badge/Python_with_AWS-E8A0BF?style=for-the-badge&logo=amazonaws&logoColor=382033)
+![Docker](https://img.shields.io/badge/Docker-D98DB4?style=for-the-badge&logo=docker&logoColor=382033)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-E8A0BF?style=for-the-badge&logo=githubactions&logoColor=382033)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-D98DB4?style=for-the-badge&logo=kubernetes&logoColor=382033)
 
-### Let's Connect
+###  Let's Connect
 
 I'm always interested in connecting with other people in technology, learning from their experiences, and exploring opportunities to grow in cloud engineering.
+
+[![Email](https://img.shields.io/badge/Email-D98DB4?style=for-the-badge&logo=gmail&logoColor=382033)](mailto:aishajobateh57@gmail.com)
