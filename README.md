@@ -53,7 +53,7 @@ Python practice and projects.
 - IBM SkillsBuild – Cloud Computing courses
 - SoloLearn – Python
 
-### 🌱 Currently Learning
+###  Currently Learning
 
 ![Python with AWS](https://img.shields.io/badge/Python_with_AWS-E8A0BF?style=for-the-badge&logo=amazonaws&logoColor=382033)
 ![Docker](https://img.shields.io/badge/Docker-D98DB4?style=for-the-badge&logo=docker&logoColor=382033)
