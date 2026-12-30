@@ -15,10 +15,17 @@ I'm interested in cloud computing, infrastructure automation, and DevOps. I'm bu
 - **Containerization:** Docker
 - **Version Control:** Git & GitHub
 
-###  Technologies & Tools
+###  Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,bash,linux,aws,terraform,docker,git,github,vscode" />
+<p>
+<img src="https://img.shields.io/badge/Python-E8A0BF?style=for-the-badge&logo=python&logoColor=382033" />
+<img src="https://img.shields.io/badge/Bash-D98DB4?style=for-the-badge&logo=gnubash&logoColor=382033" />
+<img src="https://img.shields.io/badge/Linux-E8A0BF?style=for-the-badge&logo=linux&logoColor=382033" />
+<img src="https://img.shields.io/badge/AWS-D98DB4?style=for-the-badge&logo=amazonaws&logoColor=382033" />
+<img src="https://img.shields.io/badge/Terraform-E8A0BF?style=for-the-badge&logo=terraform&logoColor=382033" />
+<img src="https://img.shields.io/badge/Docker-D98DB4?style=for-the-badge&logo=docker&logoColor=382033" />
+<img src="https://img.shields.io/badge/Git-E8A0BF?style=for-the-badge&logo=git&logoColor=382033" />
+<img src="https://img.shields.io/badge/GitHub-D98DB4?style=for-the-badge&logo=github&logoColor=382033" />
 </p>
 
 ###  Featured Projects
